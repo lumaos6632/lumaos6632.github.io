@@ -33,13 +33,13 @@
     .preview-macos { background: linear-gradient(135deg, #1e293b, #0f172a); border-color: #38bdf8; }
     .preview-cyber { background: linear-gradient(135deg, #2e1065, #09090b); border-color: #f43f5e; box-shadow: 0 0 25px rgba(244,63,94,0.2); }
     .preview-win { background: linear-gradient(135deg, #172554, #0f172a); border-color: #60a5fa; }
-    .dock { margin: 30px auto 0; background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 16px; display: flex; gap: 15px; font-size: 0.9rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-    .card { background: var(--card); padding: 30px; border-radius: 16px; border: 1px solid #1e293b; }
-    .card h3 { margin-bottom: 12px; font-size: 1.4rem; }
+    .dock { margin: 30px auto 0; background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 16px; display: flex; gap: 15px; font-size: 0.9rem; flex-wrap: wrap; justify-content: center; }
+    .single-card-wrap { max-width: 540px; margin: auto; }
+    .card { background: var(--card); padding: 36px; border-radius: 16px; border: 1px solid var(--accent); }
+    .card h3 { margin-bottom: 12px; font-size: 1.5rem; }
     .price { font-size: 2rem; font-weight: 800; margin: 15px 0; color: var(--accent); }
     ul { list-style: none; margin-bottom: 25px; color: var(--muted); }
-    ul li { margin-bottom: 8px; }
+    ul li { margin-bottom: 10px; }
     footer { text-align: center; padding: 40px 8%; border-top: 1px solid #1e293b; color: var(--muted); font-size: 0.9rem; }
   </style>
 </head>
@@ -52,7 +52,7 @@
 
 <div class="hero">
   <h1>The Operating System Built for Beauty, Speed & Safety</h1>
-  <p><span class="notranslate">Luma OS</span> combines virus-proof architecture, one-click Windows app support, and customizable desktop themes — completely free to start.</p>
+  <p><span class="notranslate">Luma OS</span> combines virus-proof architecture, one-click Windows app support, and customizable desktop themes — 100% free and open-source.</p>
   <a href="#download" class="btn btn-primary">Download Luma OS</a>
   <a href="#themes" class="btn btn-outline">Explore Themes</a>
 </div>
@@ -60,9 +60,9 @@
 <section id="themes">
   <h2>Choose Your Desktop Style</h2>
   <div class="theme-buttons">
-    <button class="theme-btn active" onclick="setTheme('macos', this)">macOS Style (PRO)</button>
-    <button class="theme-btn" onclick="setTheme('cyber', this)">Cyberpunk Neon (PRO)</button>
-    <button class="theme-btn" onclick="setTheme('win', this)">Classic Windows (FREE)</button>
+    <button class="theme-btn active" onclick="setTheme('macos', this)">macOS Style</button>
+    <button class="theme-btn" onclick="setTheme('cyber', this)">Cyberpunk Neon</button>
+    <button class="theme-btn" onclick="setTheme('win', this)">Classic Windows</button>
   </div>
   <div id="preview" class="preview-box preview-macos">
     <div>
@@ -72,36 +72,26 @@
     <div class="dock notranslate">
       <span>🌐 Zen Browser</span>
       <span>📁 Files</span>
+      <span>💻 C++ Studio</span>
       <span>🎮 Games (Wine)</span>
-      <span>⚙️ Luma Appearance</span>
     </div>
   </div>
 </section>
 
 <section id="download">
-  <h2>Choose Your Edition</h2>
-  <div class="grid">
+  <h2>Download Latest Release</h2>
+  <div class="single-card-wrap">
     <div class="card">
-      <h3><span class="notranslate">Luma OS</span> Core</h3>
-      <div class="price">Free</div>
+      <h3><span class="notranslate">Luma OS</span> 1.1</h3>
+      <div class="price">Free & Open Source</div>
       <ul>
-        <li>✓ Virus-proof immutable Linux base</li>
-        <li>✓ All world languages included</li>
-        <li>✓ Zen Browser & App Store built-in</li>
-        <li>✓ 2 standard desktop themes</li>
+        <li>✓ Virus-proof immutable Linux base (KDE Plasma 6)</li>
+        <li>✓ macOS, Cyberpunk & Windows desktop themes included</li>
+        <li>✓ Zen Browser pre-installed by default</li>
+        <li>✓ Built-in C++ development environment out of the box</li>
+        <li>✓ All world languages & Windows .exe support</li>
       </ul>
-      <a href="#" class="btn btn-outline" style="margin-left:0; width:100%; text-align:center;">Download Core (Soon)</a>
-    </div>
-    <div class="card" style="border-color: var(--accent);">
-      <h3><span class="notranslate">Luma OS</span> Pro</h3>
-      <div class="price">$15 / 500 ₽</div>
-      <ul>
-        <li>✓ Everything in Core Edition</li>
-        <li>✓ Exclusive macOS, Cyberpunk & Windows themes</li>
-        <li>✓ Pre-configured Gaming & Windows .exe pack</li>
-        <li>✓ Priority support from the Luma team</li>
-      </ul>
-      <a href="#" class="btn btn-primary" style="width:100%; text-align:center;">Get Pro Edition (Soon)</a>
+      <a href="https://github.com" target="_blank" class="btn btn-primary" style="width:100%; text-align:center;">Download Luma OS 1.1 (GitHub)</a>
     </div>
   </div>
 </section>
